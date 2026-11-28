@@ -19,6 +19,7 @@ The adjacent `moneyprinter-shorts-pack` skill uses the Remotion `ClipShort` comp
 - `src/producer_minimal_renderer.py` + `doc_renderer/`: default documentary renderer; `producer_mode.py init` writes `render_settings.renderer = "minimal_doc"` into new plans (see `docs/Configuration.md`)
 - `src/producer_score.py` + `scripts/producer_score.py`: composed procedural score bed from a cue sheet (`render_settings.background_bed`)
 - `doc_renderer/gfx_kit/` + `src/producer_sfx_synth.py`: flat explainer-graphic kit, recorder and designed SFX stems
+- `scripts/make_world_film.py` + `src/producer_world_film.py`, `scripts/build_film_timeline.py` + `src/producer_film_timeline.py`: join a world-graphics episode's `graphics/world<N>/world<N>.mp4` into `film/full_final.mp4` and cut it into renderer slots, all constants read from the episode (see `docs/producer-mode-workflow.md`)
 - `scripts/palette_qc.py` + `src/producer_palette_qc.py`: colour QC of a rendered video (saturation, neutral black, grey, dark stretches) against LIBRARY "Colour and framing"
 - `src/classes/Tts.py`: Gemini TTS implementation
 - `src/llm_provider.py`: Anthropic, MiniMax/OpenRouter, and local Ollama routing
